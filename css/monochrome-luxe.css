@@ -280,15 +280,27 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 .mono-curtain-wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
   font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif;
-  font-size: clamp(1.15rem, 2.7vw, 2rem);
+  font-size: clamp(1.2rem, 2.7vw, 2rem);
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-indent: 0.14em;
+  letter-spacing: 0.34em;
+  text-indent: 0.34em;
   text-transform: none;
   color: #ffffff;
   text-align: center;
   padding: 0 20px;
+}
+
+.mono-curtain-sub {
+  font-size: 0.56em;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  word-spacing: 0.32em;
+  opacity: 0.85;
 }
 
 .mono-curtain-line {
@@ -373,15 +385,17 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 #nav #blog-info img.site-icon {
-  height: 26px;
-  width: 26px;
-  border-radius: 6px;
-  margin-right: 2px;
-  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  height: 36px;
+  width: 36px;
+  border-radius: 9px;
+  margin-right: 0;
+  box-shadow: 0 6px 18px -6px rgba(0, 0, 0, 0.55);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
 }
 
 #nav #blog-info:hover img.site-icon {
-  transform: rotate(90deg) scale(1.06);
+  transform: rotate(90deg) scale(1.08);
+  box-shadow: 0 8px 24px -6px rgba(255, 255, 255, 0.3);
 }
 
 #nav .site-name {
@@ -487,16 +501,37 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 #page-header #site-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
   font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif !important;
-  font-size: clamp(1.7rem, 4.3vw, 3.65rem) !important;
   font-weight: 600 !important;
-  letter-spacing: 0.08em;
-  text-indent: 0.08em;
   text-transform: none !important;
   color: #ffffff !important;
-  text-shadow: 0 12px 44px rgba(0, 0, 0, 0.78) !important;
-  margin-bottom: 18px;
-  line-height: 1.25;
+  text-shadow: 0 12px 44px rgba(0, 0, 0, 0.8) !important;
+  margin-bottom: 28px;
+  line-height: 1.18;
+}
+
+#page-header #site-title .hero-title-cn {
+  display: block;
+  font-family: 'Noto Serif SC', Georgia, serif;
+  font-size: clamp(2.1rem, 4.6vw, 3.7rem);
+  font-weight: 700;
+  letter-spacing: 0.48em;
+  text-indent: 0.48em;
+}
+
+#page-header #site-title .hero-title-en {
+  display: block;
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-size: clamp(1.18rem, 2.35vw, 2.05rem);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  word-spacing: 0.38em;
+  color: rgba(245, 245, 247, 0.9);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -513,13 +548,11 @@ html.mono-motion-paused #mono-ambient-canvas {
   from {
     opacity: 0;
     transform: translateY(22px);
-    letter-spacing: 0.16em;
     filter: blur(8px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
-    letter-spacing: 0.08em;
     filter: blur(0);
   }
 }

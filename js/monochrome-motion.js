@@ -45,7 +45,7 @@
       '<div class="mono-curtain-half mono-curtain-top"></div>' +
       '<div class="mono-curtain-half mono-curtain-bottom"></div>' +
       '<div class="mono-curtain-emblem">' +
-      '  <div class="mono-curtain-wordmark">时钟弦振//CLocK PARAlĐoX</div>' +
+      '  <div class="mono-curtain-wordmark"><span>时钟弦振</span><span class="mono-curtain-sub">CLocK PARAlĐoX</span></div>' +
       '  <div class="mono-curtain-line"></div>' +
       '</div>';
     document.body.appendChild(curtain);

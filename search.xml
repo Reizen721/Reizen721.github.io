@@ -4,6 +4,157 @@
   
     
     <entry>
+      <title>ReFind：桌面寻物机器人小记</title>
+      <link href="/posts/project-refind/"/>
+      <url>/posts/project-refind/</url>
+      
+        <content type="html"><![CDATA[<h2 id="缘起"><a href="#缘起" class="headerlink" title="缘起"></a>缘起</h2><p>桌面上的小物件总有一种“离奇失踪”的本领——钥匙滑到书本后面、耳机滚进角落，单靠固定视角的摄像头往往束手无策。<strong>ReFind</strong> 正是从这个再日常不过的小困扰出发，尝试做一台能在桌面上自主移动、记忆位置并帮你重新找回物品的小型寻物机器人。</p><p>这也是我和队友一起打磨的团队项目，最终获得了 <strong>第 16 届中国教育机器人大赛一等奖</strong>。</p><hr><h2 id="它能做什么"><a href="#它能做什么" class="headerlink" title="它能做什么"></a>它能做什么</h2><ul><li><strong>自主巡桌与避障</strong>：机器人在桌面范围内移动探索，遇到边缘或障碍物会自动停靠，不会莽撞冲撞。</li><li><strong>遮挡记忆与复核</strong>：不仅能识别眼前可见的物品，还能记住曾经出现过但暂时被遮挡的位置，协助缩小寻找范围。</li><li><strong>跨端轻量化控制</strong>：配套了简洁的网页端与平板控制界面，支持实时观察状态、切换中英文界面与触发寻物任务，找到目标后通过灯光与提示音给出直观反馈。</li></ul><hr><h2 id="项目地址"><a href="#项目地址" class="headerlink" title="项目地址"></a>项目地址</h2><p>该项目已开源在 GitHub，欢迎查阅与交流：</p><ul><li><strong>GitHub 仓库</strong>：<a href="https://github.com/Reizen721/ReFind">Reizen721&#x2F;ReFind</a></li></ul>]]></content>
+      
+      
+      <categories>
+          
+          <category> 项目志 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 开源项目 </tag>
+            
+            <tag> 机器人 </tag>
+            
+            <tag> 硬件交互 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>LimbCheck：厚被遮挡下的卧床姿态感知探索</title>
+      <link href="/posts/project-limbcheck/"/>
+      <url>/posts/project-limbcheck/</url>
+      
+        <content type="html"><![CDATA[<h2 id="缘起"><a href="#缘起" class="headerlink" title="缘起"></a>缘起</h2><p>常规的人体姿态感知方法在开阔、无遮挡的画面里已经表现得相当成熟，但一旦走进真实的卧室或病房，厚重的被褥、昏暗的光线和多变的睡姿就会让画面充满不确定性。<strong>LimbCheck</strong> 关注的正是一个很朴素的问题：当关键部位被遮挡得看不清时，系统是否应该学会“知之为知之，不知为不知”，而不是盲目给出自信却错误的判断？</p><hr><h2 id="关注方向"><a href="#关注方向" class="headerlink" title="关注方向"></a>关注方向</h2><ul><li><strong>贴近真实遮挡场景</strong>：聚焦卧床状态下的上肢姿态感知问题，直面厚被覆盖带来的视觉信息缺失。</li><li><strong>更稳健的审慎判断</strong>：强调在结果可信与不可信之间建立清晰边界，尽量减少误报，让辅助看护与健康监测场景下的输出更值得信赖。</li><li><strong>持续整理中</strong>：项目目前仍在持续打磨与整理阶段，相关公开资料与代码将随研究进展逐步完善。</li></ul><hr><h2 id="项目地址"><a href="#项目地址" class="headerlink" title="项目地址"></a>项目地址</h2><p>项目主页已预留在 GitHub，后续内容整理完成后将逐步开放：</p><ul><li><strong>GitHub 仓库</strong>：<a href="https://github.com/Reizen721/LimbCheck">Reizen721&#x2F;LimbCheck</a></li></ul>]]></content>
+      
+      
+      <categories>
+          
+          <category> 项目志 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 姿态感知 </tag>
+            
+            <tag> 智慧看护 </tag>
+            
+            <tag> 研究探索 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>ContractGuard：接口变更影响审查工作台</title>
+      <link href="/posts/project-contractguard/"/>
+      <url>/posts/project-contractguard/</url>
+      
+        <content type="html"><![CDATA[<h2 id="缘起"><a href="#缘起" class="headerlink" title="缘起"></a>缘起</h2><p>在多人协作或前后端分离的开发流程里，接口字段改名、结构调整或可空性变化往往看着很小，却极容易在线上悄无声息地击穿某个不起眼的调用点。<strong>ContractGuard</strong> 就是为了把这类“上线后才暴露的兼容隐患”提前拦截在本地开发与代码审查阶段。</p><hr><h2 id="核心体验"><a href="#核心体验" class="headerlink" title="核心体验"></a>核心体验</h2><ul><li><strong>本地优先、开箱即用</strong>：无需把接口文档和源码上传到第三方平台，本地即可直接比对新旧 OpenAPI 规范，清晰列出所有破坏性变更与潜在风险点。</li><li><strong>从变更直达调用现场</strong>：不只停留在文档差异，还能把改动定位到具体的 TypeScript 调用位置，结合现有测试直观判断哪些场景会受影响。</li><li><strong>多形态协作入口</strong>：同时提供可视化网页工作台、命令行工具以及面向编码助手的协议接入方式，无论人工排查还是接入自动化流程都很顺手。</li></ul><hr><h2 id="项目地址"><a href="#项目地址" class="headerlink" title="项目地址"></a>项目地址</h2><p>该项目采用 MIT 协议开源，欢迎体验或提出建议：</p><ul><li><strong>GitHub 仓库</strong>：<a href="https://github.com/Reizen721/ContractGuard">Reizen721&#x2F;ContractGuard</a></li></ul>]]></content>
+      
+      
+      <categories>
+          
+          <category> 项目志 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 开发者工具 </tag>
+            
+            <tag> OpenAPI </tag>
+            
+            <tag> 工程效率 </tag>
+            
+            <tag> 开源项目 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>ZenAnalysis：一站式数据分析与可视化工作台</title>
+      <link href="/posts/project-zenanalysis/"/>
+      <url>/posts/project-zenanalysis/</url>
+      
+        <content type="html"><![CDATA[<h2 id="缘起"><a href="#缘起" class="headerlink" title="缘起"></a>缘起</h2><p>平时处理一份临时表格或整理实验结果时，常常要在电子表格、脚本和排版工具之间来回切换。<strong>ZenAnalysis</strong> 希望提供一种更安静、顺手的“零切换”体验：拖进一份数据文件，在同一个界面里完成整理、看图、洞察趋势，再直接输出整洁的分析报告。</p><hr><h2 id="核心体验"><a href="#核心体验" class="headerlink" title="核心体验"></a>核心体验</h2><ul><li><strong>轻松导入与整理</strong>：支持常见表格与文本数据格式（如 CSV、Excel、JSON、TSV），内置字段整理、缺失值处理、去重与基础规范化流程。</li><li><strong>多维交互图表</strong>：提供折线、柱状、环形、散点、面积、雷达等多种常见视图，支持多维汇总对比与高清图片导出。</li><li><strong>即用型统计探索与报告</strong>：内置基础描述统计、相关性观察、趋势拟合与分组探索工具，并可将分析过程一键排版为可分享的网页或打印版 PDF 报告。</li></ul><hr><h2 id="项目地址"><a href="#项目地址" class="headerlink" title="项目地址"></a>项目地址</h2><p>项目源码与版本发布记录均托管在 GitHub：</p><ul><li><strong>GitHub 仓库</strong>：<a href="https://github.com/Reizen721/ZenAnalysis">Reizen721&#x2F;ZenAnalysis</a></li></ul>]]></content>
+      
+      
+      <categories>
+          
+          <category> 项目志 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 开源项目 </tag>
+            
+            <tag> 数据分析 </tag>
+            
+            <tag> 可视化 </tag>
+            
+            <tag> Web 应用 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>DreamShield（梦盾）：无感夜间睡眠守护方案</title>
+      <link href="/posts/project-dreamshield/"/>
+      <url>/posts/project-dreamshield/</url>
+      
+        <content type="html"><![CDATA[<h2 id="缘起"><a href="#缘起" class="headerlink" title="缘起"></a>缘起</h2><p>夜间睡眠时，空调温度偏低或无意识踢被很容易导致着凉，而普通定时关机又常常让人半夜闷热醒来。<strong>DreamShield（梦盾）</strong> 是一套面向卧室场景的软硬件一体化尝试，目标是在不佩戴手环、不打扰休息的情况下，让房间环境更懂夜晚的冷暖变化。</p><hr><h2 id="核心体验"><a href="#核心体验" class="headerlink" title="核心体验"></a>核心体验</h2><ul><li><strong>低侵入的床头感知</strong>：结合床边环境温湿度与非接触式状态感知，持续观察睡眠期间的盖被与环境变化，避免强光或穿戴设备带来的束缚感。</li><li><strong>温和联动与反馈</strong>：当感知到持续异常或需要调节室温时，系统可以联动床头节点做出温和的环境调节，并支持按需复核以减少误判。</li><li><strong>多端协同管理</strong>：除了桌面端与网页控制台，项目还分别构建了原生的 Android 与 iOS &#x2F; iPadOS 客户端，方便随时查看夜间记录与调整偏好设置。</li></ul><hr><h2 id="项目地址"><a href="#项目地址" class="headerlink" title="项目地址"></a>项目地址</h2><p>梦盾由服务端、床头控制固件及双端移动应用共同组成，相关开源仓库如下：</p><ul><li><strong>核心服务端与网关</strong>：<a href="https://github.com/Reizen721/dreamshield-server">Reizen721&#x2F;dreamshield-server</a></li><li><strong>桌面端与综合包</strong>：<a href="https://github.com/Reizen721/dreamshield-sleep-guardian">Reizen721&#x2F;dreamshield-sleep-guardian</a></li><li><strong>床头控制节点固件</strong>：<a href="https://github.com/Reizen721/dreamshield-freenove-firmware">Reizen721&#x2F;dreamshield-freenove-firmware</a></li><li><strong>移动客户端</strong>：<a href="https://github.com/Reizen721/dreamshield-android">Android 版</a> · <a href="https://github.com/Reizen721/dreamshield-ios">iOS &#x2F; iPadOS 版</a></li></ul>]]></content>
+      
+      
+      <categories>
+          
+          <category> 项目志 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 开源项目 </tag>
+            
+            <tag> 物联网 </tag>
+            
+            <tag> 智能家居 </tag>
+            
+            <tag> 跨端应用 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>Kaggle学习记录</title>
       <link href="/posts/kaggle-learning-notes/"/>
       <url>/posts/kaggle-learning-notes/</url>
@@ -43,7 +194,7 @@
       <link href="/posts/welcome-to-blog/"/>
       <url>/posts/welcome-to-blog/</url>
       
-        <content type="html"><![CDATA[<h2 id="关于这里"><a href="#关于这里" class="headerlink" title="关于这里"></a>关于这里</h2><p>欢迎来到我的个人网站 <strong>时钟弦振CLocK PARAlĐoX</strong>。</p><p>这里是一方黑白极简的个人角落，用来收藏时间流逝中的片刻思考、探索记录与各类实践笔记。</p><ul><li><strong>作者</strong>：David Z. Wang (<code>Reizen721</code> &#x2F; <code>Devil__Zero</code>)</li><li><strong>GitHub 主页</strong>：<a href="https://github.com/Reizen721">@Reizen721</a></li><li><strong>Kaggle 主页</strong>：<a href="https://www.kaggle.com/davidzwang">@davidzwang</a></li><li><strong>Bilibili</strong>：<a href="https://space.bilibili.com/93869077">个人空间</a></li><li><strong>联系邮箱</strong>：<a href="mailto:&#x64;&#x65;&#x76;&#x69;&#x6c;&#x7a;&#x65;&#x72;&#x6f;&#116;&#111;&#112;&#64;&#x67;&#x6d;&#97;&#x69;&#x6c;&#x2e;&#99;&#111;&#109;">devilzerotop@gmail.com</a></li></ul><hr><h2 id="本站特性"><a href="#本站特性" class="headerlink" title="本站特性"></a>本站特性</h2><ul><li><strong>玄黑 &#x2F; 素白双模态</strong>：默认以深邃玄黑为底，右下角工具栏支持一键切换为建筑画廊风的素白模式。</li><li><strong>动态视觉与微交互</strong>：集成了黑白粒子星轨与丝绸波纹画布、卡片 3D 光影跟随、PJAX 无刷新页面切换以及滚动驱动阅读进度条；若需要极致静谧的阅读环境，可在右下角随时一键暂停背景动效。</li><li><strong>完整知识检索</strong>：支持本地全文搜索、目录联动、代码一键复制、KaTeX 数学公式与 Mermaid 流程图。</li></ul>]]></content>
+        <content type="html"><![CDATA[<h2 id="关于这里"><a href="#关于这里" class="headerlink" title="关于这里"></a>关于这里</h2><p>欢迎来到我的个人网站 <strong>时钟弦振CLocK PARAlĐoX</strong>。</p><p>这里是一方黑白极简的个人角落，用来收藏时间流逝中的片刻思考、探索记录与各类实践笔记。</p><ul><li><strong>作者</strong>：David Z. Wang (<code>Reizen721</code> &#x2F; <code>Devil__Zero</code>)</li><li><strong>GitHub 主页</strong>：<a href="https://github.com/Reizen721">@Reizen721</a></li><li><strong>Kaggle 主页</strong>：<a href="https://www.kaggle.com/davidzwang">@davidzwang</a></li><li><strong>Bilibili</strong>：<a href="https://space.bilibili.com/93869077">个人空间</a></li><li><strong>联系邮箱</strong>：<a href="mailto:&#100;&#x65;&#118;&#105;&#108;&#122;&#101;&#114;&#111;&#x74;&#x6f;&#112;&#x40;&#103;&#x6d;&#97;&#105;&#x6c;&#46;&#x63;&#111;&#x6d;">devilzerotop@gmail.com</a></li></ul><hr><h2 id="本站特性"><a href="#本站特性" class="headerlink" title="本站特性"></a>本站特性</h2><ul><li><strong>玄黑 &#x2F; 素白双模态</strong>：默认以深邃玄黑为底，右下角工具栏支持一键切换为建筑画廊风的素白模式。</li><li><strong>动态视觉与微交互</strong>：集成了黑白粒子星轨与丝绸波纹画布、卡片 3D 光影跟随、PJAX 无刷新页面切换以及滚动驱动阅读进度条；若需要极致静谧的阅读环境，可在右下角随时一键暂停背景动效。</li><li><strong>完整知识检索</strong>：支持本地全文搜索、目录联动、代码一键复制、KaTeX 数学公式与 Mermaid 流程图。</li></ul>]]></content>
       
       
       <categories>

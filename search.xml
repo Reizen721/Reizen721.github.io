@@ -39,11 +39,11 @@
     
     
     <entry>
-      <title>欢迎来到 David Z. Wang 的个人技术博客</title>
+      <title>欢迎来到 时钟弦振CLocK PARAlĐoX</title>
       <link href="/posts/welcome-to-blog/"/>
       <url>/posts/welcome-to-blog/</url>
       
-        <content type="html"><![CDATA[<h2 id="关于这里"><a href="#关于这里" class="headerlink" title="关于这里"></a>关于这里</h2><p>这是我的个人技术博客，平时主要用来记录机器学习、算法竞赛，还有写工程代码与搭建开源系统时碰到的一些问题与总结。</p><p>站点从早期的简陋实验版正式升级到了 <strong>Hexo + Butterfly 黑白高定动效版</strong>，回归纯粹的黑白灰秩序与沉浸式阅读体验，同时完整保留了之前整理的 Kaggle 竞赛学习记录。</p><ul><li><strong>作者</strong>：David Z. Wang (<code>Reizen721</code> &#x2F; <code>Devil__Zero</code>)</li><li><strong>Kaggle 主页</strong>：<a href="https://www.kaggle.com/davidzwang">@davidzwang</a></li><li><strong>GitHub 主页</strong>：<a href="https://github.com/Reizen721">@Reizen721</a></li><li><strong>Bilibili</strong>：<a href="https://space.bilibili.com/93869077">个人空间</a></li><li><strong>联系邮箱</strong>：<a href="mailto:&#100;&#101;&#118;&#105;&#x6c;&#x7a;&#x65;&#x72;&#111;&#x74;&#x6f;&#x70;&#x40;&#103;&#x6d;&#97;&#105;&#x6c;&#46;&#99;&#111;&#109;">devilzerotop@gmail.com</a></li></ul><hr><h2 id="本站特性"><a href="#本站特性" class="headerlink" title="本站特性"></a>本站特性</h2><ul><li><strong>玄黑 &#x2F; 素白双模态</strong>：默认以深邃玄黑为底，右下角工具栏支持一键切换为建筑画廊风的素白模式。</li><li><strong>动态视觉与微交互</strong>：集成了黑白粒子星轨与丝绸波纹画布、卡片 3D 光影跟随、PJAX 无刷新页面切换以及滚动驱动阅读进度条；若需要极致静谧的阅读环境，可在右下角随时一键暂停背景动效。</li><li><strong>完整知识检索</strong>：支持本地全文搜索、目录联动、代码一键复制、KaTeX 数学公式与 Mermaid 流程图。</li></ul>]]></content>
+        <content type="html"><![CDATA[<h2 id="关于这里"><a href="#关于这里" class="headerlink" title="关于这里"></a>关于这里</h2><p>欢迎来到我的个人网站 <strong>时钟弦振CLocK PARAlĐoX</strong>。</p><p>这里是一方黑白极简的个人角落，用来收藏时间流逝中的片刻思考、探索记录与各类实践笔记。</p><ul><li><strong>作者</strong>：David Z. Wang (<code>Reizen721</code> &#x2F; <code>Devil__Zero</code>)</li><li><strong>GitHub 主页</strong>：<a href="https://github.com/Reizen721">@Reizen721</a></li><li><strong>Kaggle 主页</strong>：<a href="https://www.kaggle.com/davidzwang">@davidzwang</a></li><li><strong>Bilibili</strong>：<a href="https://space.bilibili.com/93869077">个人空间</a></li><li><strong>联系邮箱</strong>：<a href="mailto:&#x64;&#x65;&#x76;&#x69;&#x6c;&#x7a;&#x65;&#x72;&#x6f;&#116;&#111;&#112;&#64;&#x67;&#x6d;&#97;&#x69;&#x6c;&#x2e;&#99;&#111;&#109;">devilzerotop@gmail.com</a></li></ul><hr><h2 id="本站特性"><a href="#本站特性" class="headerlink" title="本站特性"></a>本站特性</h2><ul><li><strong>玄黑 &#x2F; 素白双模态</strong>：默认以深邃玄黑为底，右下角工具栏支持一键切换为建筑画廊风的素白模式。</li><li><strong>动态视觉与微交互</strong>：集成了黑白粒子星轨与丝绸波纹画布、卡片 3D 光影跟随、PJAX 无刷新页面切换以及滚动驱动阅读进度条；若需要极致静谧的阅读环境，可在右下角随时一键暂停背景动效。</li><li><strong>完整知识检索</strong>：支持本地全文搜索、目录联动、代码一键复制、KaTeX 数学公式与 Mermaid 流程图。</li></ul>]]></content>
       
       
       <categories>

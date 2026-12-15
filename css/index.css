@@ -1896,7 +1896,7 @@ a:hover {
 .site-name,
 #aside-content .author-info-name,
 #aside-content .author-info-description {
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif;
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif;
 }
 .text-center {
   text-align: center;
@@ -2569,7 +2569,7 @@ figure.highlight pre .javascript .function {
   height: 100%;
   vertical-align: top;
   text-align: center;
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif;
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif;
 }
 @media screen and (max-width: 768px) {
   .type-404 .error-content .error-info {

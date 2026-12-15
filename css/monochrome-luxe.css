@@ -280,12 +280,15 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 .mono-curtain-wordmark {
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif;
-  font-size: clamp(1.35rem, 3vw, 2.2rem);
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif;
+  font-size: clamp(1.15rem, 2.7vw, 2rem);
   font-weight: 600;
-  letter-spacing: 0.42em;
-  text-indent: 0.42em;
+  letter-spacing: 0.14em;
+  text-indent: 0.14em;
+  text-transform: none;
   color: #ffffff;
+  text-align: center;
+  padding: 0 20px;
 }
 
 .mono-curtain-line {
@@ -382,10 +385,12 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 #nav .site-name {
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif;
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  font-size: 1.08rem;
+  letter-spacing: 0.05em;
+  font-size: 0.98rem;
+  text-transform: none !important;
+  white-space: nowrap;
 }
 
 #nav .menus_items .menus_item {
@@ -482,14 +487,16 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 #page-header #site-title {
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif !important;
-  font-size: clamp(2.35rem, 5.4vw, 4.4rem) !important;
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif !important;
+  font-size: clamp(1.7rem, 4.3vw, 3.65rem) !important;
   font-weight: 600 !important;
-  letter-spacing: 0.22em;
-  text-indent: 0.22em;
+  letter-spacing: 0.08em;
+  text-indent: 0.08em;
+  text-transform: none !important;
   color: #ffffff !important;
-  text-shadow: 0 12px 44px rgba(0, 0, 0, 0.75) !important;
+  text-shadow: 0 12px 44px rgba(0, 0, 0, 0.78) !important;
   margin-bottom: 18px;
+  line-height: 1.25;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -506,13 +513,13 @@ html.mono-motion-paused #mono-ambient-canvas {
   from {
     opacity: 0;
     transform: translateY(22px);
-    letter-spacing: 0.34em;
+    letter-spacing: 0.16em;
     filter: blur(8px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
-    letter-spacing: 0.22em;
+    letter-spacing: 0.08em;
     filter: blur(0);
   }
 }
@@ -649,7 +656,7 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 #page-header #post-info .post-title {
-  font-family: 'Noto Serif SC', 'Cinzel', Georgia, serif !important;
+  font-family: 'Noto Serif SC', 'Bodoni Moda', Georgia, serif !important;
   font-size: clamp(1.75rem, 3.2vw, 2.7rem) !important;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -772,7 +779,7 @@ html.mono-motion-paused #mono-ambient-canvas {
 }
 
 #recent-posts .recent-post-item > .recent-post-info > .article-title {
-  font-family: 'Noto Serif SC', 'Cinzel', Georgia, serif !important;
+  font-family: 'Noto Serif SC', 'Bodoni Moda', Georgia, serif !important;
   font-size: 1.55rem !important;
   font-weight: 700 !important;
   line-height: 1.38 !important;
@@ -867,7 +874,7 @@ html.mono-motion-paused #aside-content .card-info .avatar-img::before {
 
 #aside-content .card-info .author-info-name,
 #aside-content .card-info .author-info__name {
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif !important;
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif !important;
   font-size: 1.32rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -1011,7 +1018,7 @@ html.mono-motion-paused #aside-content .card-info .avatar-img::before {
 #article-container h2,
 #article-container h3,
 #article-container h4 {
-  font-family: 'Noto Serif SC', 'Cinzel', Georgia, serif !important;
+  font-family: 'Noto Serif SC', 'Bodoni Moda', Georgia, serif !important;
   color: var(--mono-ink) !important;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -1400,10 +1407,11 @@ hr::before {
 .mono-footer-sig {
   display: inline-block;
   margin-top: 6px;
-  font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif;
-  letter-spacing: 0.14em;
+  font-family: 'Bodoni Moda', 'Noto Serif SC', Georgia, serif;
+  letter-spacing: 0.08em;
+  text-transform: none;
   color: var(--mono-ink-muted);
-  font-size: 0.8rem;
+  font-size: 0.82rem;
 }
 
 /* ==========================================================================

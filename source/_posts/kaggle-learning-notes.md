@@ -7,10 +7,7 @@ categories:
 tags:
   - Kaggle
   - 机器学习
-  - 特征工程
-  - 集成学习
-  - NLP
-  - 时间序列
+  - 数据科学
 cover: /img/cover-kaggle.jpg
 top_img: /img/cover-kaggle.jpg
 sticky: 10

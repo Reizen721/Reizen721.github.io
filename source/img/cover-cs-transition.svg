@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="csBg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#1a1a20"/>
+      <stop offset="55%" stop-color="#0a0a0e"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+    <linearGradient id="silverBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="monolith" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#272730"/>
+      <stop offset="100%" stop-color="#08080b"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#csBg)"/>
+
+  <!-- Fine Architectural Coordinate Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="225" x2="1600" y2="225"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="675" x2="1600" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+  </g>
+
+  <!-- Three Intersecting Orbital Coordinate Rings (Agentic / Embodied / AI4Science) -->
+  <g fill="none" stroke="#ffffff">
+    <ellipse cx="800" cy="450" rx="460" ry="165" transform="rotate(-18 800 450)" stroke-opacity="0.32" stroke-width="1.4"/>
+    <ellipse cx="800" cy="450" rx="460" ry="165" transform="rotate(18 800 450)" stroke-opacity="0.32" stroke-width="1.4"/>
+    <ellipse cx="800" cy="450" rx="220" ry="410" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="5 9"/>
+    <circle cx="800" cy="450" r="290" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- Central Faceted Monolith Core -->
+  <g filter="url(#glow)">
+    <polygon points="800,250 935,450 800,650 665,450" fill="url(#monolith)" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5"/>
+    <polygon points="800,250 935,450 800,450" fill="#ffffff" fill-opacity="0.08"/>
+    <polygon points="800,450 935,450 800,650" fill="#ffffff" fill-opacity="0.03"/>
+    <line x1="800" y1="250" x2="800" y2="650" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="665" y1="450" x2="935" y2="450" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <!-- Three Satellite Nodes -->
+  <g fill="#050507" stroke="#ffffff" stroke-width="1.8" filter="url(#glow)">
+    <circle cx="465" cy="340" r="14"/>
+    <circle cx="1135" cy="340" r="14"/>
+    <circle cx="800" cy="765" r="14"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="465" cy="340" r="4"/>
+    <circle cx="1135" cy="340" r="4"/>
+    <circle cx="800" cy="765" r="4"/>
+    <circle cx="800" cy="450" r="5"/>
+  </g>
+
+  <!-- Connecting Filaments -->
+  <g stroke="url(#silverBeam)" stroke-width="1.2" stroke-opacity="0.65">
+    <line x1="465" y1="340" x2="800" y2="450"/>
+    <line x1="1135" y1="340" x2="800" y2="450"/>
+    <line x1="800" y1="765" x2="800" y2="650"/>
+  </g>
+</svg>

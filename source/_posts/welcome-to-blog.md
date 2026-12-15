@@ -5,9 +5,8 @@ updated: 2026-12-15 09:35:00
 categories:
   - 个人博客随笔
 tags:
-  - Hexo
-  - 个人主页
   - 随笔
+  - 个人主页
 cover: /img/cover-welcome.jpg
 top_img: /img/cover-welcome.jpg
 description: 于黑白光影之间，收藏时间弦振的片刻回响与日常记录。

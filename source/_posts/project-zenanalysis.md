@@ -5,9 +5,8 @@ updated: 2026-11-19 17:00:00
 categories:
   - 项目志
 tags:
-  - 数据分析
+  - 数据科学
   - 可视化
-  - Web 应用
   - 开源项目
 cover: /img/cover-zenanalysis.jpg
 top_img: /img/cover-zenanalysis.jpg

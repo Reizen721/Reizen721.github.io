@@ -6,7 +6,6 @@ categories:
   - 前沿观察
 tags:
   - 音游谱面
-  - 音乐信息检索
   - 生成式AI
   - 论文阅读
 cover: /img/cover-rhythm-chart.svg

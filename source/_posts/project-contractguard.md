@@ -5,10 +5,9 @@ updated: 2026-12-15 10:00:00
 categories:
   - 项目志
 tags:
+  - Agentic AI
+  - API
   - 开发者工具
-  - OpenAPI
-  - Agent工作流
-  - MCP
   - 开源项目
 cover: /img/cover-contractguard.jpg
 top_img: /img/cover-contractguard.jpg

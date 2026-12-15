@@ -5,9 +5,9 @@ updated: 2026-12-15 09:55:00
 categories:
   - 项目志
 tags:
-  - 梦盾
-  - 产品规划
+  - AI4Healthcare
   - 智能硬件
+  - 产品规划
   - 开源项目
 cover: /img/cover-dreamshield.jpg
 top_img: /img/cover-dreamshield.jpg

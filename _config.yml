@@ -1,0 +1,109 @@
+# Hexo Configuration
+# https://hexo.io/docs/configuration.html
+
+# Site
+title: REIZEN // 721
+subtitle: 'David Z. Wang · 机器学习与系统工程手记'
+description: 'David Z. Wang (Reizen721 / Devil__Zero) 的个人技术博客，记录 Kaggle 竞赛、机器学习、系统工程与开源项目。'
+keywords:
+  - David Z. Wang
+  - Reizen721
+  - Kaggle
+  - Machine Learning
+  - 机器学习
+  - 技术博客
+author: David Z. Wang
+language: zh-CN
+timezone: 'Asia/Shanghai'
+
+# URL
+url: https://reizen721.github.io
+permalink: posts/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: false
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+# Home page setting
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+# Category & Tag
+default_category: 随笔
+category_map:
+  Kaggle 竞赛: kaggle
+  个人博客随笔: notes
+  机器学习算法: ml
+tag_map:
+
+# Metadata elements
+meta_generator: true
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: 'mtime'
+
+# Pagination
+per_page: 10
+pagination_dir: page
+
+# Include / Exclude file(s)
+include:
+  - '.nojekyll'
+exclude:
+ignore:
+
+# Local Search (hexo-generator-search)
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
+# Theme
+theme: butterfly
+
+# Deployment (hexo-deployer-git)
+deploy:
+  type: git
+  repo: https://github.com/Reizen721/Reizen721.github.io.git
+  branch: main
+  message: 'deploy: update monochrome Hexo blog ({{ now("YYYY-MM-DD HH:mm:ss") }})'

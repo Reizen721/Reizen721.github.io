@@ -1,7 +1,7 @@
 ---
 title: ZenAnalysis：安静顺手的数据探索与报告工作台
-date: 2026-11-19 17:00:00
-updated: 2026-12-15 09:55:00
+date: 2024-07-15 17:00:00
+updated: 2026-11-19 17:00:00
 categories:
   - 项目志
 tags:

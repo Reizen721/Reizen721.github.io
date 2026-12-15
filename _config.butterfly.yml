@@ -6,7 +6,7 @@
 # Navigation
 nav:
   logo: /img/favicon.svg
-  display_title: true
+  display_title: false
   display_post_title: true
   fixed: true
 
@@ -147,7 +147,7 @@ footer:
   nav:
   owner:
     enable: true
-    since: 2026
+    since: 2022
   copyright:
     enable: true
     version: false
@@ -206,7 +206,7 @@ aside:
     enable: true
     post_count: true
     last_push_date: true
-    runtime_date: 2026-11-18 00:00:00
+    runtime_date: 2022-01-01 00:00:00
 
 # Rightside Controls
 rightside_bottom: 36px

@@ -68,6 +68,7 @@ index_generator:
 default_category: 随笔
 category_map:
   Kaggle 竞赛: kaggle
+  项目志: projects
   个人博客随笔: notes
   机器学习算法: ml
 tag_map:

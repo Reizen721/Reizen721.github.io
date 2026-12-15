@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#1b1b22"/>
+      <stop offset="52%" stop-color="#0b0b0f"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+    <linearGradient id="beamTop" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="laneFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="judgeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="noteGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a8a8b4" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="holdTail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="subtleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Velvet Obsidian Backdrop -->
+  <rect width="1600" height="900" fill="url(#bgGlow)"/>
+
+  <!-- Subtle Architectural Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="150" x2="1600" y2="150"/>
+    <line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <!-- Overhead Architectural Moonlight Cone -->
+  <polygon points="620,0 980,0 1320,900 280,900" fill="url(#beamTop)"/>
+
+  <!-- Clockwork Metronome Concentric Resonance Rings -->
+  <g fill="none" stroke="#ffffff">
+    <circle cx="800" cy="245" r="145" stroke-opacity="0.14" stroke-width="1.2"/>
+    <circle cx="800" cy="245" r="225" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="5 9"/>
+    <circle cx="800" cy="245" r="320" stroke-opacity="0.07" stroke-width="1"/>
+    <circle cx="800" cy="245" r="440" stroke-opacity="0.04" stroke-width="1" stroke-dasharray="2 10"/>
+    <line x1="800" y1="75" x2="800" y2="245" stroke-opacity="0.22" stroke-width="1.2"/>
+    <line x1="800" y1="245" x2="915" y2="165" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="800" cy="245" r="4" fill="#ffffff" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Flowing Harmonic Acoustic Waveform Ribbons -->
+  <g fill="none" stroke="url(#waveGrad)">
+    <path d="M 40 330 Q 220 265, 400 330 T 760 330 T 1120 330 T 1560 330" stroke-width="1.6"/>
+    <path d="M 40 348 Q 250 405, 460 348 T 880 348 T 1300 348 T 1560 348" stroke-width="1.1" stroke-opacity="0.65"/>
+    <path d="M 80 315 Q 290 230, 500 315 T 920 315 T 1340 315 T 1540 315" stroke-width="0.9" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Perspective 4-Lane Chart Highway -->
+  <polygon points="645,250 955,250 1335,900 265,900" fill="#060609" fill-opacity="0.82"/>
+
+  <!-- Highway Lane Dividers -->
+  <g stroke="url(#laneFade)" stroke-width="1.4">
+    <line x1="645" y1="250" x2="265" y2="900"/>
+    <line x1="722.5" y1="250" x2="532.5" y2="900"/>
+    <line x1="800" y1="250" x2="800" y2="900"/>
+    <line x1="877.5" y1="250" x2="1067.5" y2="900"/>
+    <line x1="955" y1="250" x2="1335" y2="900"/>
+  </g>
+
+  <!-- Measure / Beat Horizontal Sub-Grid Lines on Highway -->
+  <g stroke="#ffffff" stroke-width="1">
+    <line x1="615" y1="302" x2="985" y2="302" stroke-opacity="0.08"/>
+    <line x1="576" y1="368" x2="1024" y2="368" stroke-opacity="0.11"/>
+    <line x1="528" y1="450" x2="1072" y2="450" stroke-opacity="0.15"/>
+    <line x1="468" y1="552" x2="1132" y2="552" stroke-opacity="0.19"/>
+    <line x1="397" y1="674" x2="1203" y2="674" stroke-opacity="0.24"/>
+  </g>
+
+  <!-- Long Note (Hold) Translucent Ribbon on Lane 3 & Lane 1 -->
+  <polygon points="846,350 924,350 1002,552 806,552" fill="url(#holdTail)" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
+  <polygon points="560,468 672,468 594,696 420,696" fill="url(#holdTail)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1"/>
+
+  <!-- Descending Crystalline Monochrome Note Bars -->
+  <g filter="url(#subtleGlow)">
+    <!-- Distant chord (Lane 1 & 4) -->
+    <polygon points="622,310 704,310 698,320 616,320" fill="url(#noteGlass)" opacity="0.65"/>
+    <polygon points="896,310 978,310 984,320 902,320" fill="url(#noteGlass)" opacity="0.65"/>
+
+    <!-- Mid-field stream notes -->
+    <polygon points="712,386 798,386 798,399 706,399" fill="url(#noteGlass)" opacity="0.82"/>
+    <polygon points="802,438 914,438 924,453 802,453" fill="url(#noteGlass)" opacity="0.88"/>
+    <polygon points="935,492 1068,492 1080,509 945,509" fill="url(#noteGlass)" opacity="0.9"/>
+
+    <!-- Foreground dramatic notes near judgment line -->
+    <polygon points="806,544 1006,544 1018,564 806,564" fill="url(#noteGlass)"/>
+    <polygon points="635,612 794,612 794,634 620,634" fill="url(#noteGlass)"/>
+    <polygon points="416,686 598,686 588,712 398,712" fill="url(#noteGlass)"/>
+    <polygon points="1008,716 1222,716 1238,744 1020,744" fill="url(#noteGlass)"/>
+  </g>
+
+  <!-- Primary Luminous Judgment Line -->
+  <g filter="url(#softGlow)">
+    <line x1="180" y1="762" x2="1420" y2="762" stroke="url(#judgeLine)" stroke-width="3.2"/>
+    <line x1="250" y1="762" x2="1350" y2="762" stroke="#ffffff" stroke-width="1.2"/>
+  </g>
+
+  <!-- Receptor Diamond Marks on Judgment Line -->
+  <g fill="#050507" stroke="#ffffff" stroke-width="1.6" filter="url(#subtleGlow)">
+    <polygon points="468,750 480,762 468,774 456,762"/>
+    <polygon points="692,750 704,762 692,774 680,762"/>
+    <polygon points="908,750 920,762 908,774 896,762"/>
+    <polygon points="1132,750 1144,762 1132,774 1120,762"/>
+  </g>
+
+  <!-- Impact Resonance Rings at Active Lane 2 Receptor -->
+  <g fill="none" stroke="#ffffff">
+    <ellipse cx="692" cy="762" rx="48" ry="14" stroke-opacity="0.55" stroke-width="1.3"/>
+    <ellipse cx="692" cy="762" rx="88" ry="24" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <!-- Subtle Floating Dust / Starlight Motes -->
+  <g fill="#ffffff">
+    <circle cx="320" cy="210" r="1.8" fill-opacity="0.55"/>
+    <circle cx="485" cy="140" r="1.2" fill-opacity="0.38"/>
+    <circle cx="1140" cy="185" r="2" fill-opacity="0.5"/>
+    <circle cx="1290" cy="295" r="1.4" fill-opacity="0.4"/>
+    <circle cx="240" cy="490" r="1.6" fill-opacity="0.35"/>
+    <circle cx="1370" cy="520" r="1.6" fill-opacity="0.4"/>
+    <circle cx="1040" cy="120" r="1.3" fill-opacity="0.35"/>
+  </g>
+</svg>

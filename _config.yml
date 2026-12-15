@@ -2,16 +2,15 @@
 # https://hexo.io/docs/configuration.html
 
 # Site
-title: REIZEN // 721
-subtitle: 'David Z. Wang · 机器学习与系统工程手记'
-description: 'David Z. Wang (Reizen721 / Devil__Zero) 的个人技术博客，记录 Kaggle 竞赛、机器学习、系统工程与开源项目。'
+title: 时钟弦振CLocK PARAlĐoX
+subtitle: '黑白之间，听见时间弦振的回响'
+description: '时钟弦振CLocK PARAlĐoX — 在黑白与光影的缝隙中，收藏时间、秩序与思绪的回响。'
 keywords:
+  - 时钟弦振
+  - CLocK PARAlĐoX
   - David Z. Wang
   - Reizen721
-  - Kaggle
-  - Machine Learning
-  - 机器学习
-  - 技术博客
+  - 个人网站
 author: David Z. Wang
 language: zh-CN
 timezone: 'Asia/Shanghai'

@@ -1,7 +1,7 @@
 ---
-title: 欢迎来到 David Z. Wang 的个人技术博客
+title: 欢迎来到 时钟弦振CLocK PARAlĐoX
 date: 2026-11-06 10:00:00
-updated: 2026-12-15 09:00:00
+updated: 2026-12-15 09:35:00
 categories:
   - 个人博客随笔
 tags:
@@ -10,18 +10,18 @@ tags:
   - 随笔
 cover: /img/cover-welcome.jpg
 top_img: /img/cover-welcome.jpg
-description: 本站现已迁移至 Hexo + Butterfly 黑白高定主题，记录机器学习、算法竞赛以及工程开发过程中的实践笔记与思考。
+description: 于黑白光影之间，收藏时间弦振的片刻回响与日常记录。
 ---
 
 ## 关于这里
 
-这是我的个人技术博客，平时主要用来记录机器学习、算法竞赛，还有写工程代码与搭建开源系统时碰到的一些问题与总结。
+欢迎来到我的个人网站 **时钟弦振CLocK PARAlĐoX**。
 
-站点从早期的简陋实验版正式升级到了 **Hexo + Butterfly 黑白高定动效版**，回归纯粹的黑白灰秩序与沉浸式阅读体验，同时完整保留了之前整理的 Kaggle 竞赛学习记录。
+这里是一方黑白极简的个人角落，用来收藏时间流逝中的片刻思考、探索记录与各类实践笔记。
 
 - **作者**：David Z. Wang (`Reizen721` / `Devil__Zero`)
-- **Kaggle 主页**：[@davidzwang](https://www.kaggle.com/davidzwang)
 - **GitHub 主页**：[@Reizen721](https://github.com/Reizen721)
+- **Kaggle 主页**：[@davidzwang](https://www.kaggle.com/davidzwang)
 - **Bilibili**：[个人空间](https://space.bilibili.com/93869077)
 - **联系邮箱**：[devilzerotop@gmail.com](mailto:devilzerotop@gmail.com)
 

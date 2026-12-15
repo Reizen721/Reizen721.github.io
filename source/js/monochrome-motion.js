@@ -45,7 +45,7 @@
       '<div class="mono-curtain-half mono-curtain-top"></div>' +
       '<div class="mono-curtain-half mono-curtain-bottom"></div>' +
       '<div class="mono-curtain-emblem">' +
-      '  <div class="mono-curtain-wordmark">REIZEN // 721</div>' +
+      '  <div class="mono-curtain-wordmark">时钟弦振//CLocK PARAlĐoX</div>' +
       '  <div class="mono-curtain-line"></div>' +
       '</div>';
     document.body.appendChild(curtain);
@@ -98,13 +98,13 @@
     wrap.className = 'mono-hero-actions';
     wrap.innerHTML =
       '<a class="mono-hero-btn mono-hero-btn--primary" href="#content-inner">' +
-      '  <i class="fas fa-arrow-down" aria-hidden="true"></i><span>探索文章</span>' +
+      '  <i class="fas fa-arrow-down" aria-hidden="true"></i><span>探索篇章</span>' +
       '</a>' +
-      '<a class="mono-hero-btn" href="/posts/kaggle-learning-notes/">' +
-      '  <i class="fab fa-kaggle" aria-hidden="true"></i><span>Kaggle 记录</span>' +
+      '<a class="mono-hero-btn" href="/archives/">' +
+      '  <i class="fas fa-layer-group" aria-hidden="true"></i><span>时间归档</span>' +
       '</a>' +
       '<a class="mono-hero-btn" href="/about/">' +
-      '  <i class="fas fa-user-astronaut" aria-hidden="true"></i><span>关于作者</span>' +
+      '  <i class="fas fa-user-astronaut" aria-hidden="true"></i><span>关于此间</span>' +
       '</a>';
     siteInfo.appendChild(wrap);
   }

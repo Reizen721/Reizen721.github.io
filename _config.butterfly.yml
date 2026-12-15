@@ -98,10 +98,10 @@ subtitle:
     smartBackspace: true
   source: false
   sub:
-    - '黑白之间，见微知著 · Machine Learning & Competitive Data Science'
-    - 'Kaggle @davidzwang · GitHub @Reizen721'
-    - 'Feature Engineering · Systems Architecture · Monochrome Aesthetics'
-    - 'Less noise, sharper signal.'
+    - '黑白之间，听见时间弦振的回响。'
+    - 'Between silence and resonance, where time folds in monochrome.'
+    - '光影落笔，万物归序 · Clocks tick, strings vibrate, paradox lingers.'
+    - '于无色之境，收藏光阴与思绪的切片。'
 
 # 3: Cover and info alternate between left and right
 index_layout: 3
@@ -151,7 +151,7 @@ footer:
   copyright:
     enable: true
     version: false
-  custom_text: '<span class="mono-footer-sig">David Z. Wang (Reizen721) · Crafted in Noir &amp; Alabaster</span>'
+  custom_text: '<span class="mono-footer-sig">时钟弦振//CLocK PARAlĐoX · Crafted in Noir &amp; Alabaster</span>'
 
 # Aside Sidebar
 aside:
@@ -166,7 +166,7 @@ aside:
     category: true
   card_author:
     enable: true
-    description: 'CS @ Hainan University · Machine Learning & Competitive Data Science'
+    description: '在黑白与弦振之间，收藏时间、光影与思绪。'
     button:
       enable: true
       icon: fab fa-github
@@ -174,7 +174,7 @@ aside:
       link: https://github.com/Reizen721
   card_announcement:
     enable: true
-    content: '欢迎来到黑白实验室。这里长期沉淀 <strong>Kaggle 竞赛</strong>、机器学习工程与开源系统的实战记录。右下角可自由切换 <strong>玄黑 / 素白</strong> 双主题及动效模式。'
+    content: '欢迎来到我的个人网站 <strong>时钟弦振CLocK PARAlĐoX</strong>'
   card_recent_post:
     enable: true
     limit: 5
@@ -257,7 +257,7 @@ math:
 # Local Search
 search:
   use: local_search
-  placeholder: '检索文章、竞赛方案或关键词...'
+  placeholder: '检索篇章与关键词...'
   local_search:
     preload: true
     top_n_per_article: 2
@@ -322,7 +322,7 @@ font:
 
 blog_title_font:
   font_link:
-  font_family: "'Cinzel', 'Noto Serif SC', Georgia, serif"
+  font_family: "'Bodoni Moda', 'Noto Serif SC', Georgia, serif"
 
 hr_icon:
   enable: true
@@ -384,7 +384,7 @@ inject:
   head:
     - <link rel="preconnect" href="https://fonts.googleapis.com">
     - <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    - <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+    - <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
     - <link rel="stylesheet" href="/css/monochrome-luxe.css">
   bottom:
     - <script defer src="/js/monochrome-motion.js"></script>
